@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* 100% Official Averigua Brand Palette (#763C24 Terra Umber + #60A172 Botanical Sage) */
+  --color-earth-brand: #763c24;
+  --color-earth-hover: #5c2e1b;
+  --color-earth-warm: #a15b3e;
+  --color-earth-soft: #f3eae4;
+  --color-earth-deep: #321910;
+  --color-earth-abyss: #21100a;
+  --color-earth-mid: #472417;
+  --color-earth-elevated: #5a301f;
+
+  --color-canopy-brand: #60a172;
+  --color-canopy-bright: #7cc290;
+  --color-canopy-deep: #447e55;
+  --color-canopy-soft: #eaf4ec;
+
+  --color-dawn-light: #f6e4ce;
+  --color-dawn-mid: #dfad82;
+  --color-dawn-terracotta: #b86b43;
+
+  --color-stone-bg: #faf7f2;
+  --color-stone-surface: #f2ece4;
+  --color-stone-border: #e2d7cc;
+  --color-ink-primary: #2e221d;
+  --color-ink-muted: #615149;
+  --color-clay-muted: #d6c6bc;
+
+  /* Typography */
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-script: var(--font-caveat), cursive;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background-color: #321910;
+  color: #2e221d;
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #faf7f2;
+  color: #2e221d;
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #60a172;
+  color: #21100a;
+}
+
+/* Custom mineral scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #21100a;
+}
+::-webkit-scrollbar-thumb {
+  background: #763c24;
+  border-radius: 9999px;
+  border: 2px solid #21100a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #60a172;
+}
+
+/* Custom subtle topographic paper grain (Averigua Warm Earth Sky) */
+.topo-grid-dark {
+  background-image:
+    radial-gradient(circle at 50% 62%, rgba(161, 91, 62, 0.28) 0%, rgba(118, 60, 36, 0.12) 34%, rgba(50, 25, 16, 0) 64%),
+    linear-gradient(to bottom, #351b11 0%, #2d160d 76%, #21100a 100%);
+}
+
+/* Editorial animated hairline underline */
+.editorial-link {
+  position: relative;
+}
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.editorial-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Averigua geological strata ribbon (100% Official Logo Earth-to-Canopy) */
+.strata-ribbon {
+  background: linear-gradient(90deg, #763c24 0%, #a15b3e 42%, #60a172 100%);
+}
+
+/* Refined tactile card sheen on hover */
+.averigua-card {
+  transition:
+    transform 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.averigua-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Solar corona pulse behind the interactive sun CTA */
+@keyframes sunPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.94;
+  }
+}
+
+.sun-corona {
+  animation: sunPulse 6.2s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+/* Subtle marquee helper */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marqueeScroll 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  .sun-corona,
+  .animate-marquee {
+    animation: none;
+  }
+}
