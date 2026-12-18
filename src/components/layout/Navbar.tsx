@@ -58,7 +58,7 @@ export function Navbar() {
           }`}
         >
           <div className="flex items-center justify-between gap-3 pl-4 pr-2 py-2 sm:pl-7 sm:pr-2.5 sm:py-2.5">
-            {/* Official Averigua Full-Color Horizontal Logo (#763C24 + #60A172) */}
+            {/* Official Averigua Menu Logo (Symbol + Wordmark only, without tagline) */}
             <Link
               href="/"
               className="relative flex items-center shrink-0 group focus:outline-none"
@@ -66,9 +66,9 @@ export function Navbar() {
               onClick={() => setMobileOpen(false)}
             >
               <Image
-                src="/images/logos/logo-horizontal-color.png"
-                alt="Averigua — Geologia e Soluções Ambientais"
-                width={176}
+                src="/images/logos/logo-menu-color.png"
+                alt="Averigua"
+                width={182}
                 height={56}
                 priority
                 className="h-8 sm:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
