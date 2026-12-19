@@ -14,7 +14,7 @@ type Props = {
 export function AlabardaFooter({ className = "" }: Props) {
   return (
     <p className={`inline-flex items-center gap-2 text-sm whitespace-nowrap ${className}`}>
-      Desenvolvido com amor por
+      Desenvolvido por
       <a
         href="https://alabarda.com.br"
         target="_blank"
