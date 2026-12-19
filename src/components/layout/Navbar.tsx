@@ -229,7 +229,7 @@ export function BackToTopButton() {
       type="button"
       onClick={scrollToTop}
       aria-label="Voltar ao topo"
-      className={`fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#321910]/92 hover:bg-[#60A172] text-[#7CC290] hover:text-[#21100A] border border-[#60A172]/45 shadow-[0_10px_30px_rgba(33,16,10,0.32)] backdrop-blur-md transition-all duration-500 cursor-pointer ${
+      className={`fixed bottom-[78px] right-[22px] sm:bottom-[92px] sm:right-[28px] z-40 inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#321910]/92 hover:bg-[#60A172] text-[#7CC290] hover:text-[#21100A] border border-[#60A172]/45 shadow-[0_10px_30px_rgba(33,16,10,0.32)] backdrop-blur-md transition-all duration-500 cursor-pointer ${
         visible
           ? "translate-y-0 opacity-100 pointer-events-auto"
           : "translate-y-6 opacity-0 pointer-events-none"

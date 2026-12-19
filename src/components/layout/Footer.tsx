@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { AVERIGUA } from "@/data/averigua";
+import { AlabardaFooter } from "@/components/layout/AlabardaFooter";
 
 export function Footer() {
   return (
@@ -159,7 +160,7 @@ export function Footer() {
         </div>
 
         {/* Bottom Copyright & Coordinates */}
-        <div className="pt-8 pr-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-white/50">
+        <div className="pt-8 pr-16 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-white/50">
           <p>
             © {new Date().getFullYear()} {AVERIGUA.fullName}. Todos os direitos
             reservados.
@@ -167,6 +168,11 @@ export function Footer() {
           <p className="font-mono text-[11px] tracking-[0.14em] text-white/45">
             {AVERIGUA.coordinates} · {AVERIGUA.tagline.toUpperCase()}
           </p>
+        </div>
+
+        {/* Assinatura padrão Alabarda */}
+        <div className="mt-6 pt-5 pb-32 sm:pb-0 border-t border-white/10 flex items-center justify-center">
+          <AlabardaFooter className="text-white/65" />
         </div>
       </div>
     </footer>

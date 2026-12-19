@@ -9,6 +9,7 @@ import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvide
 import { BackToTopButton, Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CustomCursor, ScrollProgressBar } from "@/components/ui/CustomCursor";
+import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -86,6 +87,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
           <BackToTopButton />
+          <WhatsAppButton />
         </SmoothScrollProvider>
       </body>
     </html>
